@@ -1,0 +1,7 @@
+GUESS THE TRACK – V2 TEST
+
+Repository destinazione: guess-track-v2
+Questo pacchetto NON modifica il repository originale guess-track-test.
+
+Contiene 3 carte di prova: 001, 002, 003.
+Dopo il caricamento attiveremo GitHub Pages e testeremo la V2 prima di collegare guessthetrack.it.
